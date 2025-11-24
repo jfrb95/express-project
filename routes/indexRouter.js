@@ -9,6 +9,9 @@ indexRouter.get('/about', (req, res) => {
 indexRouter.get('/contact', (req, res) => {
   res.send('Contact Page');
 });
+indexRouter.post('/contact', (req, res) => {
+  res.send('Contact Message Sent')
+})
 indexRouter.get('/{*splat}', (req, res) => {
   res.send('404');
 });
